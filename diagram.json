@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "author": "Brevian Jekem",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 67.8, "left": 18.6, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -111.77, "left": -3.2, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -5.65,
+      "left": 336,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "lcd1:VSS", "uno:GND.1", "green", [ "v19.2", "h105.6" ] ],
+    [ "lcd1:VDD", "uno:5V", "red", [ "v19.2", "h278.5", "v240", "h-134.4" ] ],
+    [ "lcd1:RS", "uno:2", "gold", [ "v19.2", "h201.9" ] ],
+    [ "lcd1:RW", "uno:GND.1", "green", [ "v19.2", "h67.1" ] ],
+    [ "lcd1:E", "uno:3", "red", [ "v19.2", "h163.2" ] ],
+    [ "lcd1:D4", "uno:4", "green", [ "v19.2", "h105.6" ] ],
+    [ "lcd1:D5", "uno:5", "green", [ "v19.2", "h86.5" ] ],
+    [ "lcd1:D6", "uno:6", "black", [ "v19.2", "h67.4" ] ],
+    [ "lcd1:D7", "uno:7", "black", [ "v19.2", "h48.3" ] ],
+    [ "lcd1:A", "r1:1", "green", [ "v19.2", "h172.7" ] ],
+    [ "r1:2", "uno:5V", "red", [ "v278.4", "h-212.4" ] ],
+    [ "lcd1:K", "uno:GND.2", "yellow", [ "v19.2", "h144", "v240", "h-134.4", "v0", "h9.6" ] ]
+  ],
+  "dependencies": {}
+}
